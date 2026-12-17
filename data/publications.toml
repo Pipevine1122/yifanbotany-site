@@ -1,4 +1,12 @@
 # Add entries here; the template groups and sorts by year.
+# Published online 16 December 2026. Springer has not yet assigned a volume or page range.
+[[items]]
+year = 2026
+authors = "**Wang, Y.F.**, Liao, S., Guo, Z.R."
+title = "*Aristolochia xingningensis*, a new species of subgenus *Siphisia* (Aristolochiaceae) from Guangdong, China."
+journal = "Brittonia"
+doi = "https://doi.org/10.1007/s12228-026-09903-z"
+link_label = "DOI"
 # https://phytotaxa.mapress.com/pt/article/view/phytotaxa.785.2.8
 [[items]]
 year = 2026
