@@ -1,4 +1,5 @@
 # Add entries here; the template groups and sorts by year.
+# Primary links default to "Read paper". Only preprints need a different label.
 # Published online 16 December 2026. Springer has not yet assigned a volume or page range.
 [[items]]
 year = 2026
@@ -6,7 +7,6 @@ authors = "**Wang, Y.F.**, Liao, S., Guo, Z.R."
 title = "*Aristolochia xingningensis*, a new species of subgenus *Siphisia* (Aristolochiaceae) from Guangdong, China."
 journal = "Brittonia"
 doi = "https://doi.org/10.1007/s12228-026-09903-z"
-link_label = "DOI"
 # https://phytotaxa.mapress.com/pt/article/view/phytotaxa.785.2.8
 [[items]]
 year = 2026
@@ -16,7 +16,6 @@ journal = "Phytotaxa"
 volume = "785: 281–290"
 doi = "https://doi.org/10.11646/phytotaxa.785.2.8"
 researchgate = "https://www.researchgate.net/publication/418251180_Aristolochia_dengii_a_new_species_of_subg_Siphisia_Aristolochiaceae_from_China"
-link_label = "DOI"
 # Published 21 October 2026; DOI verified against the journal listing on 9 November 2026.
 [[items]]
 year = 2026
@@ -26,7 +25,6 @@ journal = "Annales Botanici Fennici"
 volume = "63: 283–291"
 doi = "https://doi.org/10.5735/085.063.0136"
 epub = "https://www.annbot.net/shared/PDF/anb63/anb63-283.epub"
-link_label = "Read paper"
 # Added from Google Scholar on 2026-10-19; citations checked against journal records.
 # https://taiwania.ntu.edu.tw/abstract/2199
 [[items]]
@@ -36,7 +34,6 @@ title = "*Aristolochia pendulistoma*, a new species of Aristolochiaceae from Nuj
 journal = "Taiwania"
 volume = "71: 531–537"
 doi = "https://doi.org/10.6165/tai.2026.71.531"
-link_label = "Read paper"
 # https://pmc.ncbi.nlm.nih.gov/articles/PMC13109732/
 [[items]]
 year = 2026
@@ -45,7 +42,6 @@ title = "*Aristolochia ferox*, a new species of subg. *Siphisia* (Aristolochiace
 journal = "PhytoKeys"
 volume = "273: 171–183"
 doi = "https://doi.org/10.3897/phytokeys.273.169468"
-link_label = "Read paper"
 [[items]]
 year = 2025
 authors = "**Wang, Y.F.**, Liao, S., Guo, Z.R., Li, P., Huang, Y.S., Onyenedum, J.G."
@@ -60,7 +56,6 @@ title = "*Aristolochia geantha* (Aristolochiaceae), a new species from Yunnan, C
 journal = "Taiwania"
 volume = "70: 293–300"
 doi = "https://doi.org/10.6165/tai.2025.70.293"
-link_label = "Read paper"
 cover = "img/covers/taiwania2025.png"
 cover_alt = "Taiwania cover featuring Aristolochia geantha"
 [[items]]
@@ -70,7 +65,6 @@ title = "*Aristolochia zhuhaiensis*, a self-supporting new species of Aristoloch
 journal = "PhytoKeys"
 volume = "254: 61–76"
 doi = "https://doi.org/10.3897/phytokeys.254.139616"
-link_label = "Read paper"
 [[items]]
 year = 2024
 authors = "Zhang, H.L., **Wang, Y.F.**, Guo, Z.R., Zhu, T., Yang, H.H., Yin, Z.J."
@@ -78,4 +72,3 @@ title = "*Aristolochia pulvinata*, a new species of Aristolochiaceae from Yunnan
 journal = "Phytotaxa"
 volume = "675: 261–272"
 doi = "https://doi.org/10.11646/phytotaxa.675.3.5"
-link_label = "Read paper"
